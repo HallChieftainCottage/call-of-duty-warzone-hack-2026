@@ -1,0 +1,7 @@
+# zfnt-48450c
+luac.out
+*.log
+vendor/
+*.luac
+node_modules/
+# 8a3x-6099
