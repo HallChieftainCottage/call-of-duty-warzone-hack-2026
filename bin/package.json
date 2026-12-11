@@ -1,0 +1,10 @@
+{
+  "name": "call-of-duty-warzone-hack-2026",
+  "version": "0.8.19",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "rev": "tmwb-3b5f"
+}
