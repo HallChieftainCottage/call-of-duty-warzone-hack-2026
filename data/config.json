@@ -1,0 +1,16 @@
+{
+  "build": "zfnt-48450c",
+  "stack": [
+    "bash",
+    "lua",
+    "javascript",
+    "php"
+  ],
+  "flags": {
+    "core": true,
+    "utils": true,
+    "misc": false
+  },
+  "revision": 888,
+  "rev": "786s-0918"
+}
